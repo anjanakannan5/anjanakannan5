@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED BANNER (put banner.gif in an assets/ folder in your profile repo) -->
-<img src="assets/banner.gif" width="100%" alt="Pixel-dithered hands reaching toward each other, animated banner" />
+<img src="workflows/banner_merged.gif" width="100%" alt="Pixel-dithered hands reaching toward each other, animated banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=3000&pause=800&color=F472B6&center=true&vCenter=true&width=700&height=60&lines=PLAYER+01%3A+ANJANA+KANNAN;M.Sc.+SOFTWARE+SYSTEMS;PSG+COLLEGE+OF+TECHNOLOGY" alt="Player 01: Anjana Kannan" />
 
