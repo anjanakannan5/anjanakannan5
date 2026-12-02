@@ -1,0 +1,48 @@
+name: Generate Breakout contribution graph
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate Dark Fresco Breakout SVG
+        uses: cyprieng/github-breakout@v1
+        with:
+          github_username: ${{ github.repository_owner }}
+          output_path: dist-dark
+          paddle_color: "#DCDDCD"
+          ball_color: "#BEBDB6"
+          bricks_colors: "#2A2727,#3F3838,#564641,#8D8A91,#DCDDCD"
+
+      - name: Generate Light Fresco Breakout SVG
+        uses: cyprieng/github-breakout@v1
+        with:
+          github_username: ${{ github.repository_owner }}
+          output_path: dist-light
+          paddle_color: "#3F3838"
+          ball_color: "#564641"
+          bricks_colors: "#E8E6DC,#C8C5B8,#9A9288,#60524D,#3F3838"
+
+      - name: Prepare output directory
+        run: |
+          mkdir -p dist
+          cp dist-dark/custom.svg dist/breakout-dark.svg
+          cp dist-light/custom.svg dist/breakout-light.svg
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

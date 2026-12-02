@@ -1,190 +1,145 @@
 <div align="center">
 
-<!-- ANIMATED BANNER (put banner.gif in an assets/ folder in your profile repo) -->
-<img src="workflows/banner_merged.gif" width="100%" alt="Pixel-dithered hands reaching toward each other, animated banner" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=3000&pause=800&color=F472B6&center=true&vCenter=true&width=700&height=60&lines=PLAYER+01%3A+ANJANA+KANNAN;M.Sc.+SOFTWARE+SYSTEMS;PSG+COLLEGE+OF+TECHNOLOGY" alt="Player 01: Anjana Kannan" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=86EFAC&center=true&vCenter=true&width=640&height=30&lines=Exploring+AI+%26+intelligent+systems;Building+full-stack+web+experiences;Leveling+up+Java+%26+DSA;Turning+ideas+into+real+projects" alt="Typing animation" />
-
-<br/>
-
-<a href="https://github.com/anjanakannan5?tab=repositories"><img src="https://img.shields.io/badge/▶_PRESS_START-F472B6?style=for-the-badge&labelColor=3B0764" alt="Press Start" /></a>
-<a href="https://www.linkedin.com/in/anjana-kannan-a39002379"><img src="https://img.shields.io/badge/PLAYER_2-LINKEDIN-86EFAC?style=for-the-badge&logo=linkedin&logoColor=3B0764&labelColor=3B0764" alt="LinkedIn" /></a>
-<a href="mailto:anjanakannan.ak2006@gmail.com"><img src="https://img.shields.io/badge/SEND-MESSAGE-FDE047?style=for-the-badge&logo=gmail&logoColor=3B0764&labelColor=3B0764" alt="Email" /></a>
+<img src="./assets/banner.gif" width="100%" alt="Pixel-dithered Creation of Adam fresco animated banner" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=anjanakannan5&label=PLAYS&color=F472B6&style=flat-square&labelColor=3B0764" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/anjanakannan5?label=FANS&style=flat-square&color=86EFAC&labelColor=3B0764" alt="Followers" />
+<h1>Anjana Kannan</h1>
+
+<p><sub>Integrated M.Sc. Software Systems &nbsp;·&nbsp; PSG College of Technology</sub></p>
+
+<p>
+  <a href="mailto:anjanakannan.ak2006@gmail.com"><img src="https://img.shields.io/badge/Email-2A2727?style=flat-square&logo=gmail&logoColor=DCDDCD" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/anjanakannan/"><img src="https://img.shields.io/badge/LinkedIn-2A2727?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0RDRERDRCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="https://github.com/anjanakannan5"><img src="https://img.shields.io/badge/GitHub-2A2727?style=flat-square&logo=github&logoColor=DCDDCD" alt="GitHub" /></a>
+</p>
 
 </div>
 
-<br/>
+---
 
-<h2 align="center">⭐ LEVEL 01 · MEET THE PLAYER</h2>
+## I. About
 
-<div align="center">
+I'm a third-year Integrated M.Sc. Software Systems student in the Department of Applied Mathematics and Computational Sciences at PSG College of Technology. I enjoy bridging mathematical structure with practical engineering—working across Python, C, and C++ on systems and backend logic, and React, Node.js, and Flask for full-stack applications. Most of my builds pair structured data in SQLite or MongoDB with everyday workflows on Linux and Windows.
 
-```text
-╔════════════════════════════════════════════════════════════╗
-║  PLAYER ..... Anjana Kannan                                ║
-║  CLASS ...... M.Sc. Software Systems @ PSG Tech            ║
-║  MISSION .... Take an idea, figure out how it works,       ║
-║                build something real.                       ║
-║                                                            ║
-║  HP  ██████████████████░░  (running on coffee)             ║
-║  XP  ████████████░░░░░░░░  LVL: always leveling up         ║
-║                                                            ║
-║  SKILL TREE                                                ║
-║   ├─ AI & LLMs         ├─ Full-stack apps                  ║
-║   └─ Cybersecurity     └─ Linux & systems                  ║
-║                                                            ║
-║  CURRENTLY TRAINING                                        ║
-║   ▸ Java (OOP & Collections)   ▸ DSA                       ║
-║   ▸ AI agents                  ▸ React & APIs              ║
-╚════════════════════════════════════════════════════════════╝
-```
+$$f(\text{Math}, \text{Code}) \longrightarrow \text{Software Systems}$$
 
-</div>
+---
 
-<br/>
+## II. Tech Stack
 
-<h2 align="center">👾 PAC-MAN IS EATING MY COMMITS</h2>
+| Category | Stack |
+|---|---|
+| **Languages** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="24" height="24" alt="Python" /> Python &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="24" height="24" alt="SQL" /> SQL &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="24" height="24" alt="C" /> C &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="24" height="24" alt="C++" /> C++ |
+| **Web** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="24" height="24" alt="React" /> React &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="24" height="24" alt="Node.js" /> Node.js &nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/DCDDCD" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/flask/2A2727" /><img src="https://cdn.simpleicons.org/flask/2A2727" width="22" height="22" alt="Flask" /></picture> Flask |
+| **Databases** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="24" height="24" alt="SQLite" /> SQLite &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="24" height="24" alt="MongoDB" /> MongoDB |
+| **Tools** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="24" height="24" alt="Git" /> Git &nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/DCDDCD" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/2A2727" /><img src="https://cdn.simpleicons.org/github/2A2727" width="22" height="22" alt="GitHub" /></picture> GitHub |
+| **OS** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="24" height="24" alt="Linux" /> Linux &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="24" height="24" alt="Windows" /> Windows |
 
-<div align="center">
+---
 
-<img src="https://raw.githubusercontent.com/anjanakannan5/anjanakannan5/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man eating my GitHub contribution graph" />
+## III. Selected Works
 
-</div>
-
-<br/>
-
-<h2 align="center">🗺️ MISSIONS</h2>
-
-<p align="center"><sub>Pick a quest to open it.</sub></p>
-
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top" align="center">
-<a href="https://github.com/anjanakannan5/CodeMedicAI"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=4000&pause=1500&color=F472B6&center=true&vCenter=true&width=380&height=40&lines=QUEST+01;CODEMEDIC+AI" alt="Quest 01: CodeMedic AI" /></a>
-<p><sub><b>AI / DEVELOPER TOOLS</b></sub></p>
-<p>An AI-assisted Python debugging project that analyzes execution errors, generates root-cause explanations, and attempts code repairs with validation.</p>
-<p><code>Python</code> <code>Ollama</code> <code>LLMs</code> <code>SQLite</code></p>
-<a href="https://github.com/anjanakannan5/CodeMedicAI"><b>▶ START QUEST</b></a>
+<td width="52%" align="center" valign="middle">
+  <a href="https://github.com/anjanakannan5/Search-Rescue-Robot">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=anjanakannan5&repo=Search-Rescue-Robot&bg_color=1C1917&title_color=DCDDCD&icon_color=BEBDB6&text_color=BEBDB6&border_color=443D38" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=anjanakannan5&repo=Search-Rescue-Robot&bg_color=F4F2EA&title_color=3F3838&icon_color=564641&text_color=564641&border_color=C9C3B4" />
+      <img width="400" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=anjanakannan5&repo=Search-Rescue-Robot&bg_color=1C1917&title_color=DCDDCD&icon_color=BEBDB6&text_color=BEBDB6&border_color=443D38" alt="Search & Rescue Robot repository card" />
+    </picture>
+  </a>
 </td>
-<td width="50%" valign="top" align="center">
-<a href="https://play-buddy-lilac.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=4000&pause=1500&color=86EFAC&center=true&vCenter=true&width=380&height=40&lines=QUEST+02;PLAYBUDDY" alt="Quest 02: PlayBuddy" /></a>
-<p><sub><b>FULL STACK / EDTECH</b></sub></p>
-<p>A child-focused learning and activity platform with learning features, child profiles, AI chat, and parent-oriented functionality.</p>
-<p><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>JWT</code></p>
-<a href="https://play-buddy-lilac.vercel.app/"><b>▶ LIVE DEMO</b></a> &nbsp;·&nbsp; <a href="https://github.com/anjanakannan5/Play-Buddy"><b>CODE</b></a>
+<td width="48%" valign="top">
+  <img src="https://img.shields.io/badge/I-ROBOTICS_%26_VISION-504E5A?style=flat-square&labelColor=2A2727" alt="I. Robotics and Vision" />
+  <br/><br/>
+  <ul>
+    <li>Live Raspberry Pi camera &amp; OpenCV pipeline running <b>YOLO11</b> detection with CSV event logging.</li>
+    <li>Rescue-triage rule engine flagging <code>fire</code>, <code>smoke</code>, and <code>person</code> alerts alongside motor &amp; MPU6050 IMU modules.</li>
+  </ul>
+  <p><code>Python</code> <code>YOLO11</code> <code>OpenCV</code> <code>Raspberry Pi</code></p>
+  <a href="https://github.com/anjanakannan5/Search-Rescue-Robot"><b>Explore Repository →</b></a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
-<a href="https://github.com/anjanakannan5/Enterprise-Network-Firewall"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=4000&pause=1500&color=FDE047&center=true&vCenter=true&width=380&height=40&lines=QUEST+03;NETWORK+FIREWALL" alt="Quest 03: Network Firewall" /></a>
-<p><sub><b>NETWORKING / SECURITY</b></sub></p>
-<p>A team project simulating an enterprise network firewall: VLAN segmentation, ACL filtering, NAT/PAT, DHCP, DNS, HTTP services, SSH administration, and an interactive GUI dashboard.</p>
-<p><code>Python</code> <code>Networking</code> <code>Cybersecurity</code></p>
-<a href="https://github.com/anjanakannan5/Enterprise-Network-Firewall"><b>▶ START QUEST</b></a>
+<td width="52%" align="center" valign="middle">
+  <a href="https://github.com/anjanakannan5/CodeMedicAI">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=anjanakannan5&repo=CodeMedicAI&bg_color=1C1917&title_color=DCDDCD&icon_color=BEBDB6&text_color=BEBDB6&border_color=443D38" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=anjanakannan5&repo=CodeMedicAI&bg_color=F4F2EA&title_color=3F3838&icon_color=564641&text_color=564641&border_color=C9C3B4" />
+      <img width="400" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=anjanakannan5&repo=CodeMedicAI&bg_color=1C1917&title_color=DCDDCD&icon_color=BEBDB6&text_color=BEBDB6&border_color=443D38" alt="CodeMedicAI repository card" />
+    </picture>
+  </a>
 </td>
-<td width="50%" valign="top" align="center">
-<a href="https://github.com/anjanakannan5/Research-Conclave-PSG-Tech"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=4000&pause=1500&color=38BDF8&center=true&vCenter=true&width=380&height=40&lines=QUEST+04;RESEARCH+CONCLAVE" alt="Quest 04: Research Conclave" /></a>
-<p><sub><b>WEB PLATFORM · PSG TECH</b></sub></p>
-<p>Official web platform for the annual Research Conclave hosted by PSG College of Technology.</p>
-<p><code>JavaScript</code> <code>Web</code></p>
-<a href="https://github.com/anjanakannan5/Research-Conclave-PSG-Tech"><b>▶ START QUEST</b></a>
+<td width="48%" valign="top">
+  <img src="https://img.shields.io/badge/II-AI_SYSTEMS_%26_DEVTOOLS-564641?style=flat-square&labelColor=2A2727" alt="II. AI Systems and DevTools" />
+  <br/><br/>
+  <ul>
+    <li>Multi-agent debugging loop that executes Python in a sandbox and diagnoses tracebacks with a local LLM.</li>
+    <li>Iteratively validates code fixes, stores execution history in <b>SQLite</b>, and surfaces results in a <b>React</b> UI.</li>
+  </ul>
+  <p><code>Python</code> <code>LLMs</code> <code>React</code> <code>SQLite</code></p>
+  <a href="https://github.com/anjanakannan5/CodeMedicAI"><b>Explore Repository →</b></a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
-<a href="https://github.com/anjanakannan5/RCMS-PSG-Tech"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=4000&pause=1500&color=C084FC&center=true&vCenter=true&width=380&height=40&lines=QUEST+05;RCMS+2026" alt="Quest 05: RCMS 2026" /></a>
-<p><sub><b>CONFERENCE WEBSITE</b></sub></p>
-<p>Official web platform for the RCMS 2026 International Conference at PSG College of Technology.</p>
-<p><code>CSS</code> <code>Web</code></p>
-<a href="https://github.com/anjanakannan5/RCMS-PSG-Tech"><b>▶ START QUEST</b></a>
+<td width="52%" align="center" valign="middle">
+  <a href="https://github.com/anjanakannan5/CyberWatch">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=anjanakannan5&repo=CyberWatch&bg_color=1C1917&title_color=DCDDCD&icon_color=BEBDB6&text_color=BEBDB6&border_color=443D38" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=anjanakannan5&repo=CyberWatch&bg_color=F4F2EA&title_color=3F3838&icon_color=564641&text_color=564641&border_color=C9C3B4" />
+      <img width="400" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=anjanakannan5&repo=CyberWatch&bg_color=1C1917&title_color=DCDDCD&icon_color=BEBDB6&text_color=BEBDB6&border_color=443D38" alt="CyberWatch repository card" />
+    </picture>
+  </a>
 </td>
-<td width="50%" valign="top" align="center">
-<a href="https://github.com/anjanakannan5?tab=repositories"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=4000&pause=1500&color=F472B6&center=true&vCenter=true&width=380&height=40&lines=QUEST+06;CLOAKING+ENGINE" alt="Quest 06: Cloaking Engine" /></a>
-<p><sub><b>SYSTEMS / LINUX</b></sub></p>
-<p>A system programming project exploring Linux process information through <code>/proc</code> and operating-system concepts.</p>
-<p><code>C</code> <code>Linux</code> <code>OS Concepts</code></p>
-<a href="https://github.com/anjanakannan5?tab=repositories"><b>▶ FIND REPOSITORY</b></a>
+<td width="48%" valign="top">
+  <img src="https://img.shields.io/badge/III-BIG_DATA_%26_SECURITY-504E5A?style=flat-square&labelColor=2A2727" alt="III. Big Data and Security" />
+  <br/><br/>
+  <ul>
+    <li>Streams network flow telemetry through <b>Apache Kafka</b> and <b>Spark MLlib</b> on the CIC-IDS2017 dataset.</li>
+    <li>Pairs <b>HBase</b> storage and thread-safe <b>DuckDB</b> queries with a <b>Flask</b> API and <b>React</b> SOC dashboard.</li>
+  </ul>
+  <p><code>Python</code> <code>Kafka</code> <code>Spark</code> <code>Flask</code> <code>React</code></p>
+  <a href="https://github.com/anjanakannan5/CyberWatch"><b>Explore Repository →</b></a>
 </td>
 </tr>
 </table>
 
-<br/>
+---
 
-<h2 align="center">🎒 INVENTORY</h2>
-
-<div align="center">
-
-<details>
-<summary><b>▶ OPEN BACKPACK</b></summary>
-<br/>
-<p><b>WEAPONS (LANGUAGES)</b></p>
-<img src="https://skillicons.dev/icons?i=python,java,js,c,cpp&theme=dark" alt="Languages" />
-<p><b>ARMOR (WEB &amp; DATABASES)</b></p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,bootstrap,mongodb,mysql&theme=dark" alt="Web and databases" />
-<p><b>GADGETS (TOOLS)</b></p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" alt="Tools" />
-</details>
-
-</div>
-
-<br/>
-
-<h2 align="center">📊 PLAYER STATS</h2>
+## IV. GitHub Telemetry
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=anjanakannan5&show_icons=true&hide_border=false&border_color=86EFAC&bg_color=0B0614&title_color=F472B6&text_color=E9D5FF&icon_color=FDE047&ring_color=F472B6&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjanakannan5&layout=compact&border_color=86EFAC&bg_color=0B0614&title_color=F472B6&text_color=E9D5FF" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=anjanakannan5&background=0B0614&border=86EFAC&ring=F472B6&fire=FDE047&currStreakNum=FDE047&currStreakLabel=F472B6&sideNums=E9D5FF&sideLabels=F472B6&dates=A78BFA" alt="Streak stats" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anjanakannan5&bg_color=0B0614&color=F472B6&line=C084FC&point=FDE047&area=true&area_color=3B0764&hide_border=true&title_color=86EFAC" width="100%" alt="Contribution activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=anjanakannan5&show_icons=true&bg_color=1C1917&title_color=DCDDCD&icon_color=BEBDB6&text_color=E5E4DC&ring_color=8D8A91&border_color=443D38" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=anjanakannan5&show_icons=true&bg_color=F4F2EA&title_color=3F3838&icon_color=564641&text_color=2A2727&ring_color=6B6263&border_color=C9C3B4" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=anjanakannan5&show_icons=true&bg_color=1C1917&title_color=DCDDCD&icon_color=BEBDB6&text_color=E5E4DC&ring_color=8D8A91&border_color=443D38" alt="Anjana Kannan's GitHub Stats" />
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=anjanakannan5&layout=compact&bg_color=1C1917&title_color=DCDDCD&text_color=E5E4DC&border_color=443D38" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=anjanakannan5&layout=compact&bg_color=F4F2EA&title_color=3F3838&text_color=2A2727&border_color=C9C3B4" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=anjanakannan5&layout=compact&bg_color=1C1917&title_color=DCDDCD&text_color=E5E4DC&border_color=443D38" alt="Anjana Kannan's Top Languages" />
+</picture>
 
 </div>
 
-<br/>
+---
 
-<h2 align="center">💬 GUESTBOOK</h2>
-
-<p align="center"><sub>Leave a message. It appears here automatically within a minute or so.</sub></p>
+## V. Contribution Breakout
 
 <div align="center">
 
-<a href="https://github.com/anjanakannan5/anjanakannan5/issues/new?template=guestbook.yml"><img src="https://img.shields.io/badge/▶_SIGN_THE_GUESTBOOK-86EFAC?style=for-the-badge&labelColor=3B0764&color=86EFAC&logoColor=white" alt="Sign the guestbook" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anjanakannan5/anjanakannan5/output/breakout-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anjanakannan5/anjanakannan5/output/breakout-light.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/anjanakannan5/anjanakannan5/output/breakout-dark.svg" alt="Breakout arcade game generated from Anjana Kannan's GitHub contribution graph" />
+</picture>
 
 </div>
 
-<br/>
+---
 
-<!--GUESTBOOK:START-->
-| | Visitor | Message | Date |
-|---|---|---|---|
-| 👻 | _Nobody yet_ | Be the first to sign! | — |
-<!--GUESTBOOK:END-->
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/anjanakannan5"><img src="https://img.shields.io/badge/GitHub-anjanakannan5-3B0764?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/anjana-kannan-a39002379"><img src="https://img.shields.io/badge/LinkedIn-Connect-3B0764?style=for-the-badge&logo=linkedin&logoColor=86EFAC" alt="LinkedIn" /></a>
-<a href="mailto:anjanakannan.ak2006@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-3B0764?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email" /></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2500&pause=1200&color=FDE047&center=true&vCenter=true&width=600&height=50&lines=THANK+YOU+FOR+PLAYING;INSERT+COIN+TO+CONTINUE" alt="Thank you for playing" />
-
-<sub><i>Still figuring things out. Building things along the way.</i></sub>
-
-</div>
+<p align="center"><i>Open to learning, building, and collaborating.</i></p>
