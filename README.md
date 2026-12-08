@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./assets/banner.mp4" width="100%" alt="Pixel-dithered Creation of Adam fresco animated banner" />
+<video src="./assets/banner.mp4" width="100%" autoplay loop muted playsinline>
+  Pixel-dithered Creation of Adam fresco animated banner
+</video>
 
 <br/><br/>
 
