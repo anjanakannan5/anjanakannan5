@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.gif" width="100%" alt="Pixel-dithered Creation of Adam fresco animated banner" />
+<img src="./assets/banner.mp4" width="100%" alt="Pixel-dithered Creation of Adam fresco animated banner" />
 
 <br/><br/>
 
